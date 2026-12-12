@@ -128,7 +128,8 @@ const Gallery = () => {
               variants={fadeIn('', '', 0.1, 1)}
               className="font-serif mt-0 text-black/70 dark:text-secondary text-[17px] max-w-3xl leading-[30px]"
             >
-              As an art enthusiast, I enjoy exploring form, light, and space through a variety of media. These pieces reflect the same curiosity about perception and geometry that drives my research in 3D reconstruction. Click on each piece to see the creative process behind the scenes!
+              My artistic practice has always been an exploration of the visual world. From sketching and watercolor to oil painting and unfamiliar mediums yet to be discovered, I enjoy the challenge of discovering new ways to interpret and represent what I see. Through these different forms of expression, I have developed a lasting fascination with perception, geometry, light, and space, which continues to inspire my curiosity about 3D/4D reconstruction and the many ways we can capture and recreate the world around us.
+              <span className="block mt-4 font-serif">Click on each piece below to explore the creative process behind it!</span>
             </p>
 
             <Masonry className="gallery-row mt-5 ">

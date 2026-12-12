@@ -1,8 +1,6 @@
 import {
-    backend,
     javascript,
     html,
-    css,
     reactjs,
     cplusplus,
     matlab,
@@ -11,35 +9,32 @@ import {
     springboot,
     csharp,
     mathematica,
-    nodejs,
     ps,
     git,
     python,
     java,
-    SSEC,
     upenn_logo,
     ssec_logo,
     maya,
     wentai,
     wiscECE,
-    wid,
     illumination,
-    carrent,
     lane,
     baking,
     baking2,
 
     girl1,
-    DogWeave,
-    Harmony,
-    HarmonyTeaser,
     girl2,
-    greenbird,
     gb1,
     gb2,
     mural1,
     mural2,
     mural3,
+    uwCrest,
+    DogWeaveCover,
+    HarmonyTeaser,
+    PhysDuoTeaser,
+    greenbird,
     venus,
     venus1,
     venus2,
@@ -49,7 +44,6 @@ import {
     puddle,
     forest2,
     eyes,
-    boat,
     cockatoo,
     fox,
     neurobrush,
@@ -59,15 +53,15 @@ import {
     wall,
     deer,
     forest,
-    man1,
     man2,
+    man1,
     man3,
     man4,
     man5,
+    man6,
     coco,
-    man6,man7,
+    man7,
     man,
-    haunted,
     haigou1,
     haigou2,
 } from "../assets";
@@ -130,14 +124,14 @@ const dogWeave = {
   id: 1,
   title: "DogWeave: High-Fidelity 3D Canine Reconstruction from a Single Image via Normal Fusion and Conditional Inpainting",
   authors: [
-    { name: "Shufan Sun", bold: true, marks: "*†" },
+    { name: "Shufan Sun", bold: true, marks: "*" },
     { name: "Chenchen Wang", marks: "*" },
     { name: "Zongfu Yu", italic: true }
   ],
   venue: "arXiv 2026",
   for_Cover: true,
   description: "An SDF-based framework for reconstructing high-fidelity 3D quadruped models from a single RGB image using style supervision. ",
-  image: DogWeave,
+  image: DogWeaveCover,
   links: {
     // project: "https://example.com/project",
     // pdf: "https://example.com/paper.pdf",
@@ -182,25 +176,25 @@ const physDuo = {
   venue: "arXiv 2026",
   for_Cover: true,
   description: "A compositional point-cloud rigid-body simulator that learns per-object free motion and a reusable pairwise contact operator, generalizing from pairwise interactions to scenes with many objects.",
-  image: Harmony,
+  image: PhysDuoTeaser,
   links: {
-    // project: "https://example.com/project",
+    project: "https://zhuomanliu.github.io/PhysDuo/",
     // pdf: "https://example.com/paper.pdf",
-    // arxiv: "https://arxiv.org/abs/xxxx.xxxxx",
-    // code: "https://github.com/example"
+    arxiv: "https://arxiv.org/abs/2612.16958",
+    code: "https://github.com/zhuomanliu/PhysDuo"
   }
 };
 
 const publicationsData = {
   "All": [
-    // physDuo,
+    physDuo,
     harmony,
-    dogWeave
+    dogWeave,
   ],
   "Conference": [],
   "Journal": [],
   "Preprint": [
-    // physDuo,
+    physDuo,
     harmony,
     dogWeave,
   ]
@@ -266,27 +260,19 @@ const experiences = [
     {
         
         title: "Research Assistant @ Penn Computer Graphics Lab",
-        company_name: "Supervised by Prof. Lingjie Liu, UPenn CIS",
+        company_name: "Supervised by Prof. Lingjie Liu & Prof. Jiatao Gu, UPenn CIS",
+        location: "Philadelphia, PA",
         icon: upenn_logo,
         iconBg: "#ffffff",
         date: "March 2026 – Current",
         points: [
        ],
     },
-      {
-        
-        title: "Conferred B.S. Degree in Computer Sciences",
-        company_name: "University of Wisconsin-Madison",
-        icon: SSEC,
-        iconBg: "#ffffff",
-        date: "Aug 2022 – Dec 2025",
-        points: [
-                  ],
-    },
     {
         
         title: "Undergraduate researcher @ Yu's Group",
         company_name: "Supervised by Prof. Zongfu Yu, ECE Dept @UW-Madison",
+        location: "Madison, WI",
         icon: wiscECE,
         iconBg: "#ffffff",
         date: "Jun 2024 – Dec 2025",
@@ -296,7 +282,8 @@ const experiences = [
     {
         title: "Charles H. Holbrow Memorial Scholarship Recepient",
         company_name: "",
-        icon: SSEC,
+        location: "Madison, WI",
+        icon: uwCrest,
         iconBg: "#ffffff",
         date: "Apr 2024",
         points: [
@@ -306,6 +293,7 @@ const experiences = [
     {
         title: "Java Developing Engineer",
         company_name: "Wingtech Inc., Shanghai",
+        location: "Shanghai, China",
         icon: wentai,
         iconBg: "#ffffff",
         date: "May 2023 - Aug 2023",
@@ -316,6 +304,7 @@ const experiences = [
     {
         title: "Undergraduate Research Scholar",
         company_name: "Supervised by Prof Sanjay Limaye, Space Science and Engineering Center @ UW-Madison",
+        location: "Madison, WI",
         icon: ssec_logo,
         iconBg: "#FFFFFF",
         date: "Sep 2022 - May 2023",
@@ -353,7 +342,7 @@ const gallery = [
        description:"Dreamwork Production - inspired, I love the layered lighting interactions.",
        isCarousel: true,
        carouselImages: [
-        wildrobot
+        wildrobot,
       ],
        tags: [
         {
@@ -372,7 +361,7 @@ const gallery = [
        description:"Chubby and enjoys papaya.",
        isCarousel: true,
        carouselImages: [
-        coco
+        coco,
       ],
        tags: [
         {
@@ -392,7 +381,7 @@ const gallery = [
        isCarousel: true,
        carouselImages: [
         haigou2,
-        haigou1
+        haigou1,
       ],
        tags: [
         {
@@ -436,7 +425,8 @@ const gallery = [
         image: girl1,
         isCarousel: true,
    carouselImages: [
-    girl2,girl1
+    girl2,
+    girl1,
   ],
         name:"Peaceful Sunset",
         description:"Uncertainty to Illumination",
@@ -517,7 +507,9 @@ const gallery = [
         image: wall,
         isCarousel: true,
    carouselImages: [
-    mural1,mural3,wall,
+    mural1,
+    mural3,
+    wall,
   ],
         name:"Mural",
         description:"This is a piece of mural of approximately 3m*2m in size. It took 25h of work in total.",
@@ -601,7 +593,8 @@ const gallery = [
    isCarousel: true,
    link:"https://issuu.com/wisconsinunion/docs/illumination_draft_1",
    carouselImages: [
-    gb2,gb1,
+    gb2,
+    gb1,
   ],
    tags: [
    {

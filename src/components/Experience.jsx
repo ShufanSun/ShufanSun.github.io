@@ -25,8 +25,23 @@ const ExperienceCard = ({ experience, isDark }) => (
                   }
         }
         contentArrowStyle={{ borderRight: isDark ? '7px solid #233225' : '7px solid #fff' }}
-        date={experience.date}
-        dateClassName="font-serif"  // Add this line
+        date={
+            <>
+                <span className='block font-serif'>{experience.date}</span>
+                {experience.location && (
+                    <span className='block font-serif mt-0.5'>
+                        <svg viewBox='0 0 24 24' width='13' height='13' fill='none' stroke='currentColor'
+                             strokeWidth='2' strokeLinecap='round' strokeLinejoin='round'
+                             aria-hidden='true' className='inline align-text-bottom mr-1'>
+                            <path d='M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z' />
+                            <circle cx='12' cy='10' r='3' />
+                        </svg>
+                        {experience.location}
+                    </span>
+                )}
+            </>
+        }
+        dateClassName="font-serif"
         iconStyle={{ background: experience.iconBg }}
         icon={
             <div className='flex justify-center items-center w-full h-full rounded-full overflow-hidden'>

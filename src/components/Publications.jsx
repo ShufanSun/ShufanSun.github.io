@@ -2,10 +2,10 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
-import { DogWeave } from "../assets";
 import { publicationsData } from '../constants';
 import Fireflies from './Fireflies';
 import GithubStars from './GithubStars';
+import ImageLightbox from './ImageLightbox';
 
 // The links a publication actually has, in display order. Callers render
 // separators between entries, so a missing link never leaves a stray "/".
@@ -21,37 +21,54 @@ export const presentLinks = (links = {}) =>
 
 const PublicationCard = ({ publication, index }) => {
   const [imageLoaded, setImageLoaded] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
+
+  // A card fades in once its thumbnail has loaded. An entry with no teaser yet
+  // would never fire onLoad, so it would sit at opacity 0 as a blank gap —
+  // treat "no image" as ready and render it text-only instead.
+  const hasImage = Boolean(publication.image);
+  const ready = imageLoaded || !hasImage;
 
   return (
     <motion.div
       key={publication.id}
-      className='rounded-xl p-4 w-full max-w-5xl bg-white border border-black/10 dark:bg-transparent dark:border-[#a2dbb8]'
+      className='rounded-xl p-3 w-full max-w-5xl bg-white border border-black/10 dark:bg-transparent dark:border-[#a2dbb8]'
       initial={{ opacity: 0 }}
-      animate={imageLoaded ? { opacity: 1 } : { opacity: 0 }}
+      animate={ready ? { opacity: 1 } : { opacity: 0 }}
       transition={{ 
         duration: 0.6, 
-        delay: imageLoaded ? index * 0.15 : 0,
+        delay: ready ? index * 0.15 : 0,
         ease: "easeOut"
       }}
     >
       <div className='flex flex-col md:flex-row gap-6'>
         {/* Thumbnail */}
+        {hasImage && (
         <div className='flex-shrink-0 relative md:self-center'>
           {/* Loading placeholder */}
           {!imageLoaded && (
             <div className='w-full md:w-80 h-48 bg-gray-800 rounded-xl animate-pulse' />
           )}
           
-          <img 
-            src={publication.image} 
+          <img
+            src={publication.image}
             alt={publication.title}
-            className={`w-full md:w-80 h-auto object-contain rounded-xl ${!imageLoaded ? 'hidden' : ''}`}
+            className={`w-full md:w-80 h-auto object-contain rounded-xl cursor-zoom-in ${!imageLoaded ? 'hidden' : ''}`}
             onLoad={() => setImageLoaded(true)}
+            onClick={() => imageLoaded && setZoomed(true)}
           />
+          {zoomed && (
+            <ImageLightbox
+              src={publication.image}
+              alt={publication.title}
+              onClose={() => setZoomed(false)}
+            />
+          )}
         </div>
+        )}
 
         {/* Content - only show when image loaded */}
-        {imageLoaded && (
+        {ready && (
           <div className='flex-1 flex flex-col'>
             {/* Title */}
             <h3 className='font-serif text-black dark:text-white text-[20px] font-bold mb-0'>
@@ -162,8 +179,6 @@ const Publications = () => {
           {/* Legend */}
           <p className='font-serif text-black/70 dark:text-white-100 text-[13px] text-center mb-4'>
             <span className='font-serif'>*</span> denotes equal contribution
-            <span className='mx-2 text-black/30'>|</span>
-            <span className='font-serif'>†</span> Corresponding Author
           </p>
 
           {/* Publications List */}

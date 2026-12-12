@@ -1,5 +1,4 @@
 import logo from "./logo.svg";
-import backend from "./backend.png";
 
 import github from "./github.png";
 import youtube from "./youtube.png";
@@ -8,12 +7,10 @@ import itch from "./itch.svg";
 import menu from "./menu.svg";
 import close from "./close.svg";
 import ps from "./tech/ps.png";
-import css from "./tech/css.png";
 import git from "./tech/git.png";
 import html from "./tech/html.png";
 import outside from "./outside.png";
 import javascript from "./tech/javascript.png";
-import nodejs from "./tech/nodejs.png";
 import greenbird from "./gallery/greenbird.jpg";
 import girl1 from "./gallery/girl/girl1.jpg";
 import girl2 from "./gallery/girl/girl2.jpg";
@@ -58,34 +55,30 @@ import cplusplus from "./tech/cplusplus.png";
 import csharp from "./tech/csharp.png";
 import mathematica from "./tech/mathematica.jpg";
 import wentai from "./company/wingtech_group_logo.jpeg";
-import SSEC from "./company/SSEC.png";
 import wiscECE from "./company/wiscECE.png";
 import ssec_logo from "./company/ssec_logo.png";
 import upenn_logo from "./company/upenn_logo.png";
-import carrent from "./carrent.png";
-import wid from "./company/WID.jpeg";
 import lane from "./lane.png";
 import baking from "./Forestry/baking1.jpg";
 import baking2 from "./Forestry/baking2.jpg";
 import eyes from "./eyes.png"
 import corn from "./corn.jpg";
 import cockatoo from "./cockatoo.png";
-import boat from "./boattracer.png";
 import neurobrush from "./neurobrush.jpg";
 import maya from "./tech/maya.png";
-import haunted from "./haunted.jpg";
 import coco from "./gallery/coco.jpg";
 import illumination from "./company/illumination.png";
-import DogWeave from "./publications/DogWeave.png";
-import Harmony from "./publications/HARMONY.png";
+import uwCrest from "./uw-crest-color-web-digital.png";
+import DogWeaveCover from "./publications/DogWeave_cover.jpg";
 import HarmonyTeaser from "./publications/HARMONY_teaser.jpg";
+import PhysDuoTeaser from "./publications/PhysDuo_teaser.jpg";
 export {
     logo,
-    backend,
     maya,
-    DogWeave,
-    Harmony,
+    uwCrest,
+    DogWeaveCover,
     HarmonyTeaser,
+    PhysDuoTeaser,
     ssec_logo,
     upenn_logo,
     mathematica,
@@ -102,24 +95,18 @@ export {
     menu,
     ps,
     close,
-    wid,
-    css,
     wentai,
     wiscECE,
-    SSEC,
     python,
     wildrobot,
     git,
     html,
     javascript,
-    nodejs,
     reactjs,
     
-    carrent,
     lane,
     baking,
     baking2,
-    haunted,
     corn,
     greenbird,
     springboot,
@@ -141,7 +128,6 @@ export {
     forest2,
     eyes,
     cockatoo,
-    boat,
     neurobrush,
     vanita,
     man,
