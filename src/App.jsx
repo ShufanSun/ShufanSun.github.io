@@ -1,5 +1,5 @@
 import { HashRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works, Gallery, StarsCanvas,Publications, Footer } from './components';
+import { About, Experience, Feedbacks, Hero, Navbar, Tech, Works, Gallery, StarsCanvas,Publications, Footer } from './components';
 import { useEffect, useRef, useLayoutEffect } from 'react';
 import './index.css';
 import React from 'react';
@@ -62,7 +62,6 @@ const App = () => {
             <Route key="experience" path="/experience" element={<Experience />} />
             <Route key="projects" path="/projects" element={<Works />} />
             <Route key="gallery" path="/gallery" element={<Gallery />} />
-            {/* <Route path="/contact" element={<Contact />} /> */}
           </Routes>
         </div>
         <Footer />
