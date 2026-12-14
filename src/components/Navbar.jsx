@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { styles } from "../styles";
 import { navLinks } from "../constants";
-import { logo, menu, close } from "../assets";
+import { logo, logoDark, menu, close } from "../assets";
 import ThemeToggle, { useIsDark } from "./ThemeToggle";
 
 const Navbar = () => {
@@ -52,7 +52,8 @@ const Navbar = () => {
           className='flex items-center gap-2'
           onClick={() => handleNavClick("")}
         >
-          <img src={logo} alt='logo' className='w-9 h-9 object-contain' />
+          <img src={logo} alt='Shufan Sun' className='h-8 w-auto object-contain dark:hidden' />
+          <img src={logoDark} alt='' aria-hidden='true' className='h-8 w-auto object-contain hidden dark:block' />
           <p className='text-black dark:text-white text-[18px] font-serif font-bold cursor-pointer flex'>
             Shufan Sun &nbsp;
           </p>

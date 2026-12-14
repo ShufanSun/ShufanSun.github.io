@@ -1,4 +1,5 @@
-import logo from "./logo.svg";
+import logo from "./logo_cat.png";
+import logoDark from "./logo_cat_dark.png";
 
 import github from "./github.png";
 import youtube from "./youtube.png";
@@ -74,6 +75,7 @@ import HarmonyTeaser from "./publications/HARMONY_teaser.jpg";
 import PhysDuoTeaser from "./publications/PhysDuo_teaser.jpg";
 export {
     logo,
+    logoDark,
     maya,
     uwCrest,
     DogWeaveCover,
